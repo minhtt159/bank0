@@ -24,7 +24,7 @@ jobs:
     # apply the embedded migrations and skip without TEST_DATABASE_DSN.
     services:
       postgres:
-        image: postgres:18
+        image: postgres:19
         env:
           POSTGRES_USER: admin
           POSTGRES_PASSWORD: admin
@@ -146,7 +146,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgres:
-        image: postgres:18
+        image: postgres:19
         env:
           POSTGRES_USER: admin
           POSTGRES_PASSWORD: admin
